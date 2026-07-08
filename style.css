@@ -1,0 +1,52 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(0, 0, 255, 0.247);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.progress {
+    width: 300px;
+    height: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.bar {
+    height: 100%;
+    width: 1%;
+    background: linear-gradient(90deg, #06b6d4, #3b82f6);
+    transition: width .05s linear;
+}
+
+.percent {
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+}
+
+.message {
+    margin-top: 10px;
+    font-size: 18px;
+    color: white;
+}
